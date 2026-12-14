@@ -1,6 +1,0 @@
-{
-  "name": "Margin — PDF Reader & Annotator",
-  "description": "Clean web workspace to upload, read, annotate, review, and export PDFs with highlights, notes, ink drawing, callouts, and threaded comments.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
